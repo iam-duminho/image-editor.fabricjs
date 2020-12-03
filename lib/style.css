@@ -384,3 +384,8 @@ body {
   cursor: default;
   color: #888;
 }
+
+.svg-viewer svg{
+  width: 100px;
+  height: auto;
+}
