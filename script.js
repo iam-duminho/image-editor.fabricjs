@@ -4,6 +4,7 @@ try {
   const buttons = [
     'select',
     'shapes',
+    'objects',
     'draw',
     'line',
     'path',

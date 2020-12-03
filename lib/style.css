@@ -151,7 +151,7 @@ body {
   width: 40px;
 }
 
-#shapes-panel .button {
+#shapes-panel .button, #objects-panel .button  {
   cursor: pointer;
   line-height: 0;
   overflow: hidden;
@@ -162,7 +162,7 @@ body {
   margin: 9px;
 }
 
-#shapes-panel .canvas-object{
+#shapes-panel .canvas-object, #objects-panel .canvas-object{
   cursor: pointer;
   overflow: hidden;
   padding: 0;
