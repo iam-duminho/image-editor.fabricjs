@@ -171,6 +171,7 @@ body {
   line-height: inherit;
   width: auto;
   display: flex;
+  align-items: center;
 }
 
 #background-panel .canvas-size-setting input {
@@ -384,6 +385,12 @@ body {
   color: #888;
 }
 
-.canvas-object-wrapper{
-  margin-top: 30px;
+.canvas-object-title{
+  margin-bottom: 10px !important;
+}
+
+.svg-viewer{
+  padding: 5px;
+  border: 1px solid grey;
+  margin-right: 10px;
 }

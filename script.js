@@ -40,10 +40,10 @@ try {
             endAngle: 6.283185307179586,
             fill: "#0B61A4",
             height: 100,
-            left: 150,
+            left: 0,
             radius: 50,
             startAngle: 0,
-            top: 150,
+            top: 0,
             type: "circle",
             version: "4.2.0",
             width: 100
@@ -52,10 +52,10 @@ try {
             endAngle: 6.283185307179586,
             fill: "#d96f13",
             height: 100,
-            left: 250,
+            left: 100,
             radius: 50,
             startAngle: 0,
-            top: 150,
+            top: 0,
             type: "circle",
             version: "4.2.0",
             width: 100
@@ -66,12 +66,12 @@ try {
       name: "Black Triangle",
       objects: [
         {
-          height: 150,
+          height: 100,
           left: 0,
           top: 0,
           type: "triangle",
           version: "4.2.0",
-          width: 300
+          width: 200
         }
       ]
     }
