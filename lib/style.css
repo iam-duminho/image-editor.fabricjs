@@ -112,6 +112,7 @@ body {
   height: -ms-fill-available;
   height: fill-available;
   height: -moz-fill-available;
+  overflow: scroll;
 }
 
 .toolpanel .title {
