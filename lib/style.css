@@ -126,7 +126,7 @@ body {
   text-transform: uppercase;
 }
 
-.toolpanel .content .hide-show-handler {
+.toolpanel .tool-wrapper .hide-show-handler {
   position: absolute;
   top: calc(50% - 40px);
   right: -42px;
@@ -137,15 +137,22 @@ body {
   border-top-right-radius: 3px;
   border-bottom-right-radius: 3px;
   cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
 
-  background-image: url('/lib/caret-left.svg');
+
   background-size: 10px;
   background-repeat: no-repeat;
   background-position: center center;
 }
 
-.toolpanel.closed .content .hide-show-handler {
-  background-image: url('/lib/caret-right.svg');
+.toolpanel .tool-wrapper .hide-show-handler svg{
+  height: 45px;
+}
+
+.toolpanel.closed .tool-wrapper .hide-show-handler svg{
+  transform: rotate(180deg);
 }
 
 .spectrum.with-add-on {
@@ -394,4 +401,12 @@ body {
   padding: 5px;
   border: 1px solid grey;
   margin-right: 10px;
+}
+
+.tool-wrapper{
+  height: -webkit-fill-available;
+  height: -ms-fill-available;
+  height: fill-available;
+  height: -moz-fill-available;
+  overflow: visible;
 }
